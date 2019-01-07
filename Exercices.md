@@ -5,7 +5,7 @@
 read a txt file from hdfs , create RDD "Personne"
 map to PairRDD , groupByKey, and put the result on hdfs
 
-[./spark_submit_generique.sh](https://github.com/SLENGLET/spark-kata/blob/master/spark_submit_generique.sh) [Exercice1](https://github.com/SLENGLET/spark-kata/blob/master/src/main/scala/org/lenglet/fr/Exercice1.scala)
+[./spark_submit_generique.sh](https://github.com/SLENGLET/spark-kata/blob/master/spark_submit_generique.sh) [Exercice1](https://github.com/SLENGLET/spark-kata/blob/master/src/main/scala/fr/lenglet/sparktoolbox/exercices/Exercice1.scala)
 
 **Exercice 2 :**
 
