@@ -1,4 +1,4 @@
-Welcome to the spark-kata wiki !
+Welcome to the SparkToolBox wiki !
 
 You will find 
 
