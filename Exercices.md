@@ -25,3 +25,9 @@ and RDD Travel, map the RDD to PairRDD , leftOuterJoin  and print the result on 
 read messages from kafka topic , write messages in hbase table   
 
 [./spark_submit_generique_V2.sh](https://github.com/SLENGLET/sparkToolBox/blob/master/spark_submit_generique_V2.sh) [Exercice4](https://github.com/SLENGLET/SparkToolBox/blob/master/src/main/scala/fr/lenglet/sparktoolbox/exercices/Exercice4.scala)
+
+**Exercice 5 :** 
+
+read messages from kafka topic , write messages in Orientdb ( DB Graphe)
+
+[./spark_submit_generique_V2.sh](https://github.com/SLENGLET/sparkToolBox/blob/master/spark_submit_generique_V2.sh) [Exercice5](https://github.com/SLENGLET/SparkToolBox/blob/master/src/main/scala/fr/lenglet/sparktoolbox/exercices/Exercice5.scala)
